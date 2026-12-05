@@ -1,0 +1,24 @@
+QSkill Internship – Slab 1 (Beginner)
+Task 3: Matrix Operations Tool using Python and NumPy
+
+Objective
+To create a simple interactive matrix operations tool using Python and NumPy.
+
+Operations Performed
+1. Matrix addition
+2. Matrix subtraction
+3. Matrix multiplication
+4. Transpose of Matrix A
+5. Determinant of Matrix A
+
+Observations
+- NumPy was used to create and process 2×2 matrices.
+- The user entered the values of both matrices.
+- The program displayed the selected operation's result.
+- Matrix addition, subtraction, multiplication, transpose, and determinant were implemented.
+
+Conclusion
+The Matrix Operations Tool was created using Python and NumPy. This task provided practice in taking user input, using NumPy arrays, and performing basic matrix operations.
+
+Note
+The notebook uses 2×2 matrices to keep the project beginner-friendly. Run the cells in order. When prompted, enter the matrix values and then choose an operation from 1 to 5.
