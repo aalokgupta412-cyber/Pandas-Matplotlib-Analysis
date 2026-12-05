@@ -1,0 +1,12 @@
+HOUSE PRICE PREDICTION - OBSERVATIONS
+=============================================
+Total Records: 250
+Training Records: 200
+Testing Records: 50
+Mean Absolute Error: 102975.79
+Mean Squared Error: 16424704109.58
+Root Mean Squared Error: 128158.90
+R2 Score: 0.7098
+
+Conclusion:
+The model shows a relatively good fit.
