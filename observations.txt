@@ -1,0 +1,31 @@
+DATA ANALYSIS OBSERVATIONS
+========================================
+Average of units_sold: 5.96
+Average of unit_price: 373.09
+Average of marketing_spend: 489.44
+Average of revenue: 1967.09
+Average of cost: 1264.92
+Average of profit: 212.72
+Average of customer_rating: 4.00
+
+Highest Average Column:
+revenue: 1967.09
+
+Correlation Analysis:
+                 units_sold  unit_price  marketing_spend  revenue  cost  \
+units_sold             1.00       -0.80            -0.08    -0.05 -0.28   
+unit_price            -0.80        1.00             0.01     0.31  0.51   
+marketing_spend       -0.08        0.01             1.00     0.31  0.27   
+revenue               -0.05        0.31             0.31     1.00  0.97   
+cost                  -0.28        0.51             0.27     0.97  1.00   
+profit                 0.49       -0.25            -0.63     0.36  0.24   
+customer_rating       -0.17        0.19             0.09     0.12  0.15   
+
+                 profit  customer_rating  
+units_sold         0.49            -0.17  
+unit_price        -0.25             0.19  
+marketing_spend   -0.63             0.09  
+revenue            0.36             0.12  
+cost               0.24             0.15  
+profit             1.00            -0.07  
+customer_rating   -0.07             1.00  
